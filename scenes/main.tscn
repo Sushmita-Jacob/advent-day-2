@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://dn5vk3ssyfsoj" path="res://scenes/pipe.tscn" id="2_tbgi4"]
 [ext_resource type="PackedScene" uid="uid://bhw2o1appt4xl" path="res://scenes/bird.tscn" id="3_jyhfs"]
 [ext_resource type="PackedScene" uid="uid://oe138gtgck3" path="res://scenes/ground.tscn" id="4_jyhfs"]
+[ext_resource type="PackedScene" uid="uid://cmvmroyfwr4ui" path="res://scenes/game_over.tscn" id="6_tefeu"]
 
 [node name="Main" type="Node" unique_id=1396716282]
 script = ExtResource("1_sugp2")
@@ -17,8 +18,25 @@ offset = Vector2(432, 384)
 [node name="Bird" parent="." unique_id=1538113864 instance=ExtResource("3_jyhfs")]
 
 [node name="Ground" parent="." unique_id=1075470417 instance=ExtResource("4_jyhfs")]
+z_index = 1
 
 [node name="PipeTimer" type="Timer" parent="." unique_id=528250850]
 wait_time = 1.5
 
+[node name="ScoreLabel" type="Label" parent="." unique_id=1633031546]
+z_index = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -54.5
+offset_right = 9.0
+offset_bottom = 25.0
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 40
+text = "Score: 0"
+
+[node name="GameOver" parent="." unique_id=307834168 instance=ExtResource("6_tefeu")]
+
+[connection signal="hit" from="Ground" to="." method="_on_ground_hit"]
 [connection signal="timeout" from="PipeTimer" to="." method="_on_pipe_timer_timeout"]
+[connection signal="restart" from="GameOver" to="." method="_on_game_over_restart"]
