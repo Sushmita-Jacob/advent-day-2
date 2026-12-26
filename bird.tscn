@@ -1,0 +1,3 @@
+[gd_scene format=3 uid="uid://bhw2o1appt4xl"]
+
+[node name="Bird" type="CharacterBody2D" unique_id=1538113864]
