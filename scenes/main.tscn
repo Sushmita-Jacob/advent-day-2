@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://dm6e36t7l07am"]
+
+[ext_resource type="Texture2D" uid="uid://b18e6snq4w8i5" path="res://assets/bg.png" id="1_o5qli"]
+
+[node name="Main" type="Node" unique_id=1396716282]
+
+[node name="Background" type="Sprite2D" parent="." unique_id=1690891026]
+texture = ExtResource("1_o5qli")
+offset = Vector2(432, 384)
