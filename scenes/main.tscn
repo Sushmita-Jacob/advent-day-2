@@ -1,12 +1,14 @@
 [gd_scene format=3 uid="uid://dm6e36t7l07am"]
 
 [ext_resource type="Texture2D" uid="uid://b18e6snq4w8i5" path="res://assets/bg.png" id="1_o5qli"]
-[ext_resource type="Script" uid="uid://ch018k081y02m" path="res://scenes/main.gd" id="1_sugp2"]
-[ext_resource type="PackedScene" uid="uid://bhw2o1appt4xl" path="res://bird.tscn" id="3_jyhfs"]
+[ext_resource type="Script" uid="uid://ch018k081y02m" path="res://code/main.gd" id="1_sugp2"]
+[ext_resource type="PackedScene" uid="uid://dn5vk3ssyfsoj" path="res://scenes/pipe.tscn" id="2_tbgi4"]
+[ext_resource type="PackedScene" uid="uid://bhw2o1appt4xl" path="res://scenes/bird.tscn" id="3_jyhfs"]
 [ext_resource type="PackedScene" uid="uid://oe138gtgck3" path="res://scenes/ground.tscn" id="4_jyhfs"]
 
 [node name="Main" type="Node" unique_id=1396716282]
 script = ExtResource("1_sugp2")
+pipe_scene = ExtResource("2_tbgi4")
 
 [node name="Background" type="Sprite2D" parent="." unique_id=1690891026]
 texture = ExtResource("1_o5qli")
@@ -15,3 +17,8 @@ offset = Vector2(432, 384)
 [node name="Bird" parent="." unique_id=1538113864 instance=ExtResource("3_jyhfs")]
 
 [node name="Ground" parent="." unique_id=1075470417 instance=ExtResource("4_jyhfs")]
+
+[node name="PipeTimer" type="Timer" parent="." unique_id=528250850]
+wait_time = 1.5
+
+[connection signal="timeout" from="PipeTimer" to="." method="_on_pipe_timer_timeout"]
