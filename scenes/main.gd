@@ -12,6 +12,7 @@ const PIPE_DELAY : int = 100
 const PIPE_RANGE : int = 200
 
 func _ready():
+	screen_size = get_window().size
 	new_game()
 	
 func new_game():
@@ -35,3 +36,12 @@ func start_game():
 	game_running = true
 	$Bird.flying = true
 	$Bird.flap()
+	
+func _process(delta):
+	if game_running:
+		scroll += SCROLL_SPEED
+		
+		if scroll >= screen_size.x:
+			scroll = 0
+		
+		$Ground.position.x = -scroll

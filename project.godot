@@ -18,7 +18,7 @@ config/icon="res://assets/icon.svg"
 [display]
 
 window/size/viewport_width=864
-window/size/viewport_height=768
+window/size/viewport_height=936
 
 [editor_plugins]
 

@@ -3,6 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://b18e6snq4w8i5" path="res://assets/bg.png" id="1_o5qli"]
 [ext_resource type="Script" uid="uid://ch018k081y02m" path="res://scenes/main.gd" id="1_sugp2"]
 [ext_resource type="PackedScene" uid="uid://bhw2o1appt4xl" path="res://bird.tscn" id="3_jyhfs"]
+[ext_resource type="PackedScene" uid="uid://oe138gtgck3" path="res://scenes/ground.tscn" id="4_jyhfs"]
 
 [node name="Main" type="Node" unique_id=1396716282]
 script = ExtResource("1_sugp2")
@@ -12,3 +13,5 @@ texture = ExtResource("1_o5qli")
 offset = Vector2(432, 384)
 
 [node name="Bird" parent="." unique_id=1538113864 instance=ExtResource("3_jyhfs")]
+
+[node name="Ground" parent="." unique_id=1075470417 instance=ExtResource("4_jyhfs")]
