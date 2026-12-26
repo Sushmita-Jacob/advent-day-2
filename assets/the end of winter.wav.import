@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://4lg1xt54vhss"
+path="res://.godot/imported/the end of winter.wav-b8e63eaedcb516e5743fbb2eaf4808f5.sample"
+
+[deps]
+
+source_file="res://assets/the end of winter.wav"
+dest_files=["res://.godot/imported/the end of winter.wav-b8e63eaedcb516e5743fbb2eaf4808f5.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

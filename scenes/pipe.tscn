@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://dn5vk3ssyfsoj"]
 
 [ext_resource type="Script" uid="uid://beg83b5xbxoal" path="res://code/pipe.gd" id="1_arpqm"]
-[ext_resource type="Texture2D" uid="uid://jaklops2mbk1" path="res://assets/pipe.png" id="2_8p0di"]
+[ext_resource type="Texture2D" uid="uid://ck7sjq2o7n6a0" path="res://assets/pipe.png" id="2_8p0di"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ejsh2"]
 size = Vector2(78, 36)

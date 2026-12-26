@@ -25,6 +25,7 @@ func new_game():
 	scroll = 0
 	$ScoreLabel.text = "SCORE: " + str(score)
 	$GameOver.hide()
+	$BackgroundMusic.play()
 	get_tree().call_group("pipes", "queue_free")
 	pipes.clear()
 	generate_pipes()
@@ -75,6 +76,7 @@ func generate_pipes():
 func scored():
 	score += 1
 	$ScoreLabel.text = "SCORE: " + str(score)
+	$ScoreSound.play()
 	
 func check_top():
 	if $Bird.position.y < 0:
@@ -87,6 +89,7 @@ func stop_game():
 	$Bird.flying = false
 	game_running = false
 	game_over = true
+	$BackgroundMusic.stop()
 	
 func bird_hit():
 	$Bird.falling = true

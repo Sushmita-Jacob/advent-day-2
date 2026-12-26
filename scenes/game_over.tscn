@@ -1,16 +1,18 @@
 [gd_scene format=3 uid="uid://cmvmroyfwr4ui"]
 
 [ext_resource type="Script" uid="uid://11emkfublbuc" path="res://code/game_over.gd" id="1_wqhvx"]
-[ext_resource type="Texture2D" uid="uid://cch0hxm64lj0o" path="res://assets/restart.png" id="2_tbwuq"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_wqhvx"]
+load_path = "res://.godot/imported/restart.png-e3341f5ab3201ffaa3fc76965a1ab56e.ctex"
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_racf3"]
-texture = ExtResource("2_tbwuq")
+texture = SubResource("CompressedTexture2D_wqhvx")
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_7m3ot"]
-texture = ExtResource("2_tbwuq")
+texture = SubResource("CompressedTexture2D_wqhvx")
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_v3hpu"]
-texture = ExtResource("2_tbwuq")
+texture = SubResource("CompressedTexture2D_wqhvx")
 
 [node name="GameOver" type="CanvasLayer" unique_id=307834168]
 script = ExtResource("1_wqhvx")
